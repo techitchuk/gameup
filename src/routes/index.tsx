@@ -137,7 +137,7 @@ function Home() {
           <div>
             <p className="font-display text-sm tracking-widest text-lime uppercase">The toughest critic</p>
             <h2 className="mt-2 font-display text-5xl leading-none tracking-wide text-balance uppercase">
-              Used by Nate Diaz.
+              Used daily by Nate Diaz.
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-pretty text-mist">
               GAME UP is the plant-based line Nick and Nate Diaz put their name on. If it doesn’t hold up in a fight camp, it doesn’t ship. POWER BALM is the product the catalog is built around.
